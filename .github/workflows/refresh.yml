@@ -3,9 +3,9 @@ name: Weekly refresh
 # Monday 07:00 America/New_York. GitHub cron is UTC-only and does not observe
 # DST, so 11:00 UTC is 07:00 EDT during the season (and 06:00 EST after
 # November). The Restaurant Week season ends 2026-09-06, well inside EDT.
+# Retired 2026-12-06: the schedule is off. This repo is superseded by
+# Kejjeh/nyc-restaurants, and the srw26 listing API now returns no rows.
 on:
-  schedule:
-    - cron: '0 11 * * 1'
   workflow_dispatch:
     inputs:
       force_menus:

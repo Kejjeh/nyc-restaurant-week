@@ -976,3 +976,7 @@ a:hover { text-decoration-thickness: 2px; }
   font-family: var(--mono); font-size: 10px; letter-spacing: .04em;
   color: var(--ink-3); text-transform: uppercase;
 }
+
+/* Retired 2026-12-06: points readers to the maintained copy in nyc-restaurants. */
+.retiredNote { margin: 0; padding: .6rem 1rem; background: #fff4d6; color: #3a2e00; font-size: .95rem; text-align: center; }
+.retiredNote a { color: inherit; font-weight: 600; }

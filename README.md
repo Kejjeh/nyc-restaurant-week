@@ -1,5 +1,13 @@
 # NYC Restaurant Week — Summer 2026 tracker
 
+> **Retired 2026-12-06. Use <https://github.com/Kejjeh/nyc-restaurants> instead.**
+> That repo carries everything here (2,596 of these 2,670 files are byte-identical
+> there), plus the award roster, and it serves the same Summer 2026 dashboard at
+> <https://kejjeh.github.io/nyc-restaurants/restaurant-week.html>. The weekly
+> refresh below no longer runs on a schedule (the listing API returns no rows
+> since the season closed); this repo is kept read-only as the record of the
+> tracker as it stood on 2026-08-29.
+
 **PUBLIC REPO as of 2026-08-02.** Dashboard:
 <https://kejjeh.github.io/nyc-restaurant-week/>
 

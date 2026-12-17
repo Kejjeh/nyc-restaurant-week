@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "repository": "Kejjeh/nyc-restaurant-week",
+  "repositoryId": 1350268593,
+  "visibility": "public",
+  "defaultBranch": "main",
+  "mode": "manual",
+  "writeEnabled": false,
+  "releaseEnabled": false,
+  "maxCorrectionRounds": 2
+}
